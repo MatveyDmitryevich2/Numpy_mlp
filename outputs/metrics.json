@@ -1,0 +1,15 @@
+{
+  "layer_sizes": [
+    4,
+    64,
+    64,
+    4
+  ],
+  "epochs": 100,
+  "learning_rate": 0.01,
+  "batch_size": 64,
+  "accum_steps": 4,
+  "l2_lambda": 0.0001,
+  "grad_clip": 5.0,
+  "test_mse": 0.0532707630828466
+}
